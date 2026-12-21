@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy Box — магазин енергетиків</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>⚡ Energy Box</h1>
+    <p>Енергетичні напої Non Stop з безкоштовною доставкою</p>
+  </header>
+
+  <main class="container">
+    <section class="products">
+        <article class="card" data-id="01">
+          <img class="product-img" src="img/original.svg" alt="Non Stop Original 0,5 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Original</h3>
+            <p class="muted" data-items-in-box>0,5 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">42 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+        <article class="card" data-id="02">
+          <img class="product-img" src="img/original-big.svg" alt="Non Stop Original 0,75 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Original</h3>
+            <p class="muted" data-items-in-box>0,75 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">45 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+        <article class="card" data-id="03">
+          <img class="product-img" src="img/jungle.svg" alt="Non Stop Jungle 0,25 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Jungle</h3>
+            <p class="muted" data-items-in-box>0,25 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">32 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+        <article class="card" data-id="04">
+          <img class="product-img" src="img/boost.svg" alt="Non Stop Boost 0,25 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Boost</h3>
+            <p class="muted" data-items-in-box>0,25 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">32 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+        <article class="card" data-id="05">
+          <img class="product-img" src="img/zoom.svg" alt="Non Stop Zoom 0,25 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Zoom</h3>
+            <p class="muted" data-items-in-box>0,25 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">32 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+        <article class="card" data-id="06">
+          <img class="product-img" src="img/day.svg" alt="Non Stop Day 0,5 л">
+          <div class="card-body">
+            <h3 class="item-title">Non Stop Day</h3>
+            <p class="muted" data-items-in-box>0,5 л</p>
+            <div class="details-wrapper">
+              <div class="items counter-wrapper">
+                <div class="items__control" data-action="minus">-</div>
+                <div class="items__current" data-counter>1</div>
+                <div class="items__control" data-action="plus">+</div>
+              </div>
+              <div class="price">
+                <div class="price__weight">банка</div>
+                <div class="price__currency">42 грн.</div>
+              </div>
+            </div>
+            <button data-cart type="button" class="btn">+ у кошик</button>
+          </div>
+        </article>
+    </section>
+
+    <aside class="cart">
+      <h2>Ваше замовлення</h2>
+      <div class="alert" data-cart-empty>Кошик порожній</div>
+      <div class="cart-wrapper"></div>
+
+      <div class="cart-total">
+        <p>Доставка: <b class="free">безкоштовна</b></p>
+        <p>До сплати: <b><span class="total-price">0</span> грн.</b></p>
+      </div>
+
+      <form class="order-form none" data-order-form>
+        <h3>Оформити замовлення</h3>
+        <input type="tel" placeholder="Ваш номер телефону" pattern="[+0-9 ()\-]{10,19}" title="Наприклад: +380 67 123 45 67" required>
+        <button type="submit" class="btn btn--primary">Замовити</button>
+      </form>
+      <p class="success none" data-success>Дякуємо! Замовлення прийнято.</p>
+    </aside>
+  </main>
+
+  <script src="js/toggleCartStatus.js"></script>
+  <script src="js/calcCartPrice.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>

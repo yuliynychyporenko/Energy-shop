@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<rect width="300" height="200" fill="#eef1f4"/>
+<rect x="114" y="13" width="72" height="10" rx="4" fill="#b9c0c7"/>
+<rect x="108" y="18" width="84" height="166" rx="14" fill="#e07a12"/>
+<path d="M162 40 L132 108 H150 L138 142 L170 90 H152 Z" fill="#fff3b0"/>
+<text x="150" y="166" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#fff">DAY</text>
+</svg>

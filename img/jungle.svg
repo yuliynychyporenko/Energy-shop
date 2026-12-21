@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<rect width="300" height="200" fill="#eef1f4"/>
+<rect x="118" y="33" width="64" height="10" rx="4" fill="#b9c0c7"/>
+<rect x="112" y="38" width="76" height="140" rx="14" fill="#1f6b3a"/>
+<path d="M162 60 L132 108 H150 L138 136 L170 90 H152 Z" fill="#b7e04b"/>
+<text x="150" y="160" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#fff">JUNGLE</text>
+</svg>
